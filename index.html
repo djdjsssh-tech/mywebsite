@@ -1,0 +1,74 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Обо мне</title>
+  <style>
+    body {
+      font-family: Tahoma;
+      background-color: white;
+      color: black;
+    }
+
+    h1, p {
+      text-align: center;
+    }
+
+    button {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background-color: grey;
+      color: black;
+      border: none;
+      cursor: pointer;
+      margin: 10px;
+    }
+   #clock {
+      top: 10px:
+      font-size: 30px;
+      font-weight: bold;
+      color: black;
+  }
+   
+  </style>
+</head>
+<body>
+
+  <h1>Здравствуйте. Меня зовут Дмитрий Алексеевич, я расскажу немного о себе</h1>
+
+  <p>Мне 20 лет, информации больше не имеется!</p>
+
+  <h2>Мои мечты:</h2>
+  <ul>
+    <li>Уйти с завода.</li>
+    <li>Перестать работать слесарем.</li>
+    <li>Прекратить производственное развитие.</li>
+    <li>Закончить обучение на предприятии.</li>
+    <li>И моя <strong>самая</strong> главная мечта — придя с работы домой, не смывать с себя полторы тонны грязи.</li>
+  </ul>
+
+  <h2>Ниже кнопка, на которую я добавил своё фото.</h2>
+
+  <!-- Кнопки -->
+  <button onclick="document.getElementById('img').style.display = 'block'">
+    <b>Показать фото Дмитрия</b>
+  </button>
+
+  <button onclick="document.getElementById('img').style.display = 'none'">
+    <b>Спрятать фото Дмитрия...</b>
+  </button>
+
+  <br><br>
+
+  <!-- Фото -->
+  <img id="img" src="https://obj.altapress.ru/picture/820520/600x340.webp" width="400" style="display: none; border: 2px solid white; border-radius: 8px;">
+<h2> Текущее время в городе Ленинград: <button> <div id="clock" style=font.size: 30px;"></div></h2>
+<script>
+ setInterval( () => {
+ const now = new Date();
+ document.getElementById("clock").textContent=now.toLocaleTimeString();
+ }, 1000); 
+</script> </button>
+</body>
+</html>
